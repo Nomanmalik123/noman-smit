@@ -1,0 +1,144 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: linear-gradient(180deg, #212126 0%, #212126 69.79%, #212126 99.99%, #212126 100%);
+    
+}
+.navb{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 22px 24px;
+}
+.navb img{
+    width: 180px;
+    height: 36px;
+}
+.nav-links ul   {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    width: 800px;
+    height: 24px;
+    
+}
+.nav-links ul a{
+    color: white;
+    text-decoration: none;
+}
+.post-job{
+    color: #463BDB;
+}
+.switchbtn i{
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+.nav-links ul .post-job{
+     color: #6851ff;
+    font-weight: bold;
+}
+.heading1{
+    color: white;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 950px;
+    height: 200px;
+    font-size: 80px;
+    margin-top: 40px;
+    background: linear-gradient(106.43deg, #522fd4, #6bdcff 95.12%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: 
+    transparent;
+    background-clip: text;
+    margin: 0;
+    padding: 0;
+    margin-left: 100px;
+}
+.pushbtn{
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    margin: auto;
+    padding: 5px 8px;
+    border-radius: 40px;
+    margin-top: 20px;
+    transition: all 0.6s ease;
+    width: max-content;
+    background-color:#38383D;
+    border: 1px solid #606064;
+    width: 280px;
+
+    
+}
+.pushbtn:hover{
+    box-shadow: rgb(104, 81, 255, 0.3) 0px 12px 40px;
+    transform: scale(1.1);
+    backdrop-filter: blur(15px);
+}
+.pushbtn .hirebtn{
+    background-color: #5B45ED;
+    border: none;
+    color: white;
+   
+}
+
+.hirebtn{
+    width: 145px;
+    height: 60px;
+    border-radius: 40px;
+    border: none;
+    
+    
+}
+#applybtn{
+    width:145px ;
+    height: 60px;
+    border-radius: 40px;
+    background-color: transparent !important;
+    border: none; 
+    color: white;
+}
+ .container p {
+    color: white;
+    margin: 30px auto;
+    text-align:center;
+    width: 65%;
+}
+
+.btn2nd{
+    background-color: #009FD9;
+    transition: all 0.6s ease;
+    width: fit-content;
+    border-radius: 40px;
+    color:white;
+    margin: 0 auto;
+    display: block;
+    
+}
+.btn2nd :hover{
+    box-shadow:#009FD9;   
+    backdrop-filter: blur(15px);
+    transform: scale(1.1);
+}
+.container .find{
+    width: 140px;
+    height: 50px;
+    border-radius: 40px;
+    border: none;
+    color:white ;
+    background-color: #009FD9;
+}
+.container h2{
+    color:#5B45ED ;
+    margin: 30px auto;
+    text-align:center;
+    width: 65%;
+}
